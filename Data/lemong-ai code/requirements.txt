@@ -1,0 +1,15 @@
+# 語音與 AI 模組
+openai
+openai-whisper
+gTTS
+torch
+opencc
+
+# Web / API
+flask
+flask-cors
+pyngrok
+requests
+
+# 前端介面
+gradio
